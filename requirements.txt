@@ -1,0 +1,7 @@
+requests
+pyautogui
+pyttsx3
+whisper
+pillow
+opencv-python
+psutil
